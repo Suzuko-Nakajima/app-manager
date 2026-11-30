@@ -27,10 +27,7 @@ function flatpakMissingOrCorrupted() {
 }
 
 function get_version() {
-    echo ""
-    echo "[App Manager] Version 2026.10.24.01"
-    echo "~ Supplied by Killjoy Katherine."
-    echo ""
+    echo "2026.11.30.01"
 }
 
 function permissionViolation() {
@@ -327,7 +324,9 @@ function main() {
             esac
             ;;
         "--version")
-            get_version
+            echo "[App Manager] Version: $(get_version)"
+            echo "[App Manager] Supplied by: Killjoy Katherine"
+            echo ""
             ;;
         *)
             echo "[App Manager] Action '$action' not recognized."
