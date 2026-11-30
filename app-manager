@@ -27,7 +27,7 @@ function flatpakMissingOrCorrupted() {
 }
 
 function get_version() {
-    echo "2026.11.30.02"
+    echo "2026.11.30.03"
 }
 
 function permissionViolation() {
